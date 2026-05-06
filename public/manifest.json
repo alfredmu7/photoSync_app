@@ -1,0 +1,16 @@
+{
+  "short_name": "PhotoSync",
+  "name": "APSystem PhotoSync",
+  "icons": [
+    {
+      "src": "/favico_photosync.png",
+      "sizes": "32x32",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#000000",
+  "background_color": "#000000"
+}

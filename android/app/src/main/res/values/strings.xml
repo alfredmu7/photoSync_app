@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">apsystem_photosync</string>
+    <string name="title_activity_main">apsystem_photosync</string>
+    <string name="package_name">com.jci.photosync</string>
+    <string name="custom_url_scheme">com.jci.photosync</string>
+</resources>
